@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giáng Sinh An Lành — Thiệp Chúc Mừng Kỳ Diệu</title>
+  <meta name="description"
+    content="Trang web Giáng Sinh kỳ diệu với tuyết rơi, cực quang, ông già Noel cưỡi tuần lộc bay qua bầu trời đêm và tấm thiệp chúc mừng Giáng Sinh 3D.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Luxury Calligraphy Fountain Pen Signature Intro -->
+  <div class="intro-veil" id="introVeil" role="region" aria-label="Màn hình giới thiệu Designed by Phucsisme">
+    <div class="intro-stage" id="introStage">
+      <canvas id="introCanvas" class="intro-canvas"></canvas>
+
+      <!-- Detailed Gold & Midnight-Enamel Calligraphy Fountain Pen (Nib tip pinned at 6,134) -->
+      <svg id="calligraphyPen" class="calligraphy-pen" viewBox="0 0 140 140" width="140" height="140"
+        aria-hidden="true">
+        <defs>
+          <linearGradient id="penBarrel" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3b1d2e" />
+            <stop offset="35%" stop-color="#19101c" />
+            <stop offset="70%" stop-color="#0d1b2e" />
+            <stop offset="100%" stop-color="#2c1624" />
+          </linearGradient>
+          <linearGradient id="penGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff8d6" />
+            <stop offset="45%" stop-color="#f2c453" />
+            <stop offset="100%" stop-color="#a87018" />
+          </linearGradient>
+          <linearGradient id="penNib" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#fffbe6" />
+            <stop offset="42%" stop-color="#f5c956" />
+            <stop offset="100%" stop-color="#b47a1c" />
+          </linearGradient>
+        </defs>
+        <!-- Pen Body aligned cleanly along 45deg diagonal with exact nib tip at (6, 134) -->
+        <g transform="translate(6, 134) rotate(-45)">
+          <!-- Golden Split Calligraphy Nib (Tip right at 0,0) -->
+          <path d="M0,0 L16,-6.5 L26,-5 L26,5 L16,6.5 Z" fill="url(#penNib)" stroke="#8c5a10" stroke-width="0.9"
+            stroke-linejoin="round" />
+          <!-- Nib Ink Slit & Breather Hole -->
+          <line x1="0.8" y1="0" x2="16.5" y2="0" stroke="#543308" stroke-width="1" />
+          <circle cx="17" cy="0" r="1.5" fill="#543308" />
+          <!-- Gold Collar Ring -->
+          <rect x="25" y="-5.6" width="5.5" height="11.2" rx="1.4" fill="url(#penGold)" />
+          <!-- Tapered Grip Section -->
+          <path d="M30.5,-5.2 L54,-6.8 L54,6.8 L30.5,5.2 Z" fill="#131620" stroke="#2f3b52" stroke-width="0.6" />
+          <!-- Ornate Double Gold Cap Band -->
+          <rect x="53.5" y="-7.4" width="6.5" height="14.8" rx="1.5" fill="url(#penGold)" />
+          <line x1="56.8" y1="-7.2" x2="56.8" y2="7.2" stroke="#996412" stroke-width="0.9" />
+          <!-- Glossy Midnight-Burgundy Lacquer Barrel -->
+          <path d="M60,-7.3 L148,-6.2 C156,-5.6 160,-3.2 160,0 C160,3.2 156,5.6 148,6.2 L60,7.3 Z"
+            fill="url(#penBarrel)" stroke="#5c4256" stroke-width="0.6" />
+          <!-- Specular Lacquer Highlight along Barrel -->
+          <path d="M64,-4.2 L146,-3.4" stroke="rgba(255, 245, 220, 0.34)" stroke-width="1.8" stroke-linecap="round" />
+          <!-- Gold Clip & Tail Finial -->
+          <path d="M96,-7.5 L146,-6.8 C150,-6.8 152,-8.6 148,-9.2 L102,-9.4 C97,-9.4 95,-8.5 96,-7.5 Z"
+            fill="url(#penGold)" />
+          <path d="M153,-4.8 C159,-3.8 162,-2 162,0 C162,2 159,3.8 153,4.8 Z" fill="url(#penGold)" />
+        </g>
+      </svg>
+
+      <!-- Sleek 1-Tap Gift Gate (shown automatically only when browser blocks cold audio autoplay) -->
+      <div class="intro-audio-gate" id="introAudioGate" role="button" tabindex="0"
+        aria-label="Chạm để mở món quà Giáng Sinh và bật âm thanh">
+        <div class="gate-star" aria-hidden="true">✦</div>
+        <p class="gate-eyebrow">MERRY CHRISTMAS 2026</p>
+        <h1 class="gate-title">Món Quà Nhỏ Dành Cho Bé</h1>
+        <span class="gate-cta">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+          <span>Chạm để chào đón yêu thương nhoa bé ơi</span>
+        </span>
+      </div>
+
+      <p class="intro-tagline" id="introTagline">✦ Merry Christmas 2026 ✦</p>
+    </div>
+
+    <button type="button" class="intro-skip-btn" id="btnSkipIntro">Bỏ qua →</button>
+  </div>
+
+  <!-- Main Winter Night Stage -->
+  <main class="scene" id="scene" aria-label="Khung cảnh đêm Giáng Sinh kỳ diệu">
+    <!-- Subtle Cinematic Vignette Frame -->
+    <div class="cinematic-vignette" aria-hidden="true"></div>
+    <!-- Sky, Horizon Glow & Aurora Layers -->
+    <div class="sky-gradient" aria-hidden="true"></div>
+    <div class="aurora-layer" aria-hidden="true">
+      <div class="aurora-ribbon aurora-1"></div>
+      <div class="aurora-ribbon aurora-2"></div>
+      <div class="aurora-ribbon aurora-3"></div>
+    </div>
+    <div class="horizon-mist" aria-hidden="true"></div>
+
+    <!-- Background Stars, Bokeh & Fireworks Canvas -->
+    <canvas id="skyCanvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+    <!-- Full Luminous Moon with Atmospheric Halo -->
+    <div class="moon-wrapper" aria-hidden="true">
+      <div class="moon-halo-outer"></div>
+      <div class="moon-halo"></div>
+      <div class="moon">
+        <span class="crater c1"></span>
+        <span class="crater c2"></span>
+        <span class="crater c3"></span>
+        <span class="crater c4"></span>
+      </div>
+    </div>
+
+    <!-- Top Christmas Fairy Lights Garland -->
+    <header class="fairy-garland" aria-hidden="true">
+      <svg class="garland-wire" viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path d="M-20,10 Q180,82 360,24 T720,26 T1080,24 T1460,12" fill="none" stroke="rgba(12, 34, 28, 0.92)"
+          stroke-width="4.5" />
+        <path d="M-20,10 Q180,82 360,24 T720,26 T1080,24 T1460,12" fill="none" stroke="rgba(34, 92, 64, 0.62)"
+          stroke-width="10" stroke-dasharray="3 6" stroke-linecap="round" />
+      </svg>
+      <div class="bulb-row" id="bulbRow"></div>
+    </header>
+
+    <!-- THREE.JS 3D WINTER VILLAGE, ALPINE CHALET & 3D SANTA SLEIGH -->
+    <canvas id="threeCanvas" class="fx-canvas three-canvas" aria-hidden="true"></canvas>
+
+    <!-- Foreground Snowfall & Interactive Stardust Canvas -->
+    <canvas id="snowCanvas" class="fx-canvas fx-foreground" aria-hidden="true"></canvas>
+
+    <!-- Story Banner Subtitle during Santa's Flight -->
+    <div class="flight-banner" id="flightBanner" role="status" aria-live="polite">
+      <span class="banner-sparkle">✦</span>
+      <span id="flightBannerText">Ông già Noel đang cưỡi tuần lộc mang phép màu Giáng Sinh đến...</span>
+      <span class="banner-sparkle">✦</span>
+    </div>
+
+    <!-- Floating Studio Glassmorphic HUD Controls -->
+    <nav class="hud-controls" aria-label="Điều khiển hiệu ứng Giáng Sinh">
+      <button type="button" class="hud-btn" id="btnSound" title="Bật / tắt nhạc Giáng Sinh" aria-pressed="false">
+        <span class="hud-icon" id="soundIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+        </span>
+        <span class="hud-label">Nhạc Noel</span>
+      </button>
+      <button type="button" class="hud-btn" id="btnCamera3D" title="Đổi góc nhìn mô hình nhà 3D">
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5 12 3l9 7.5" />
+            <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+            <path d="M9.5 21v-6h5v6" />
+          </svg>
+        </span>
+        <span class="hud-label" id="cameraModeLabel">Toàn cảnh 3D</span>
+      </button>
+      <button type="button" class="hud-btn" id="btnSnowMode" title="Đổi hiệu ứng tuyết rơi">
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="2" x2="12" y2="22" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
+            <line x1="19.07" y1="4.93" x2="4.93" y2="19.07" />
+          </svg>
+        </span>
+        <span class="hud-label" id="snowModeLabel">Tuyết dịu</span>
+      </button>
+      <button type="button" class="hud-btn" id="btnFireworks" title="Bắn pháo hoa ánh sao">
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2Z" />
+          </svg>
+        </span>
+        <span class="hud-label">Pháo sao</span>
+      </button>
+      <button type="button" class="hud-btn" id="btnReplaySanta" title="Xem lại ông già Noel bay qua">
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </span>
+        <span class="hud-label">Bay lại</span>
+      </button>
+      <button type="button" class="hud-btn hud-btn-accent" id="btnToggleCardView" title="Hiển thị hoặc ẩn thiệp">
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 7L2 7" />
+          </svg>
+        </span>
+        <span class="hud-label" id="cardViewLabel">Mở thiệp</span>
+      </button>
+    </nav>
+
+    <!-- 3D CHRISTMAS GREETING CARD OVERLAY (LARGER LUXURY EDITION) -->
+    <section class="card-stage" id="cardStage" aria-label="Thiệp chúc mừng Giáng Sinh" aria-hidden="true">
+      <div class="card-backdrop-dim" id="cardBackdrop"></div>
+
+      <div class="card-shell" id="cardShell">
+        <!-- 3D Interactive Folding Card -->
+        <div class="greeting-card" id="greetingCard">
+          <!-- Front Cover (Rotates open on left hinge) -->
+          <div class="card-leaf card-cover" id="cardCover" role="button" tabindex="0"
+            aria-label="Nhấn để mở hoặc gấp tấm thiệp Giáng Sinh">
+            <!-- Outer Front Face -->
+            <div class="card-face card-front">
+              <div class="foil-sheen"></div>
+              <div class="cover-border">
+                <span class="corner tl">✦</span>
+                <span class="corner tr">✦</span>
+                <span class="corner bl">✦</span>
+                <span class="corner br">✦</span>
+
+                <p class="cover-eyebrow">★ MERRY CHRISTMAS 2026 ★</p>
+
+                <!-- Ornate Gold Foil Wreath & Tree Emblem -->
+                <div class="cover-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 160 160" width="152" height="152">
+                    <defs>
+                      <linearGradient id="foilGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fff8d6" />
+                        <stop offset="48%" stop-color="#f2c453" />
+                        <stop offset="100%" stop-color="#a87018" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="80" cy="80" r="70" fill="none" stroke="url(#foilGold)" stroke-width="1.5"
+                      stroke-dasharray="3 5" opacity="0.88" />
+                    <circle cx="80" cy="80" r="61" fill="rgba(12, 42, 30, 0.42)" stroke="url(#foilGold)"
+                      stroke-width="1.4" />
+                    <circle cx="80" cy="80" r="55" fill="none" stroke="url(#foilGold)" stroke-width="0.7"
+                      opacity="0.5" />
+                    <!-- Golden Bethlehem Star -->
+                    <polygon points="80,26 83.5,36 94,37 86,43.5 88.5,53.5 80,47.5 71.5,53.5 74,43.5 66,37 76.5,36"
+                      fill="url(#foilGold)" />
+                    <!-- Stylized Layered Golden Tree -->
+                    <path d="M80,50 L56,84 Q80,90 104,84 Z" fill="url(#foilGold)" opacity="0.95" />
+                    <path d="M80,68 L48,106 Q80,113 112,106 Z" fill="url(#foilGold)" opacity="0.9" />
+                    <path d="M80,88 L40,126 Q80,134 120,126 Z" fill="url(#foilGold)" opacity="0.85" />
+                    <rect x="75" y="126" width="10" height="10" rx="1.5" fill="url(#foilGold)" />
+                    <!-- Sparkle dots -->
+                    <circle cx="36" cy="56" r="2.2" fill="#fff6cc" />
+                    <circle cx="124" cy="58" r="2.4" fill="#fff6cc" />
+                    <circle cx="32" cy="96" r="1.8" fill="#fff6cc" />
+                    <circle cx="128" cy="98" r="2" fill="#fff6cc" />
+                  </svg>
+                </div>
+
+                <h1 class="cover-title">Thiệp Chúc Mừng<br>Giáng Sinh</h1>
+                <p class="cover-subtitle">Món quà phép màu từ Ông Già Noel</p>
+
+                <div class="wax-seal-btn">
+                  <span class="wax-seal-icon">✉</span>
+                  <span>Chạm để mở thiệp</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Inside-Left Face (Visible once card opens) -->
+            <div class="card-face card-inside-left">
+              <div class="inside-left-frame">
+                <p class="left-top-tag">✦ ĐÊM GIÁNG SINH AN LÀNH ✦</p>
+
+                <div class="snowglobe-art">
+                  <div class="globe-glass">
+                    <img src="assets/photo.jpg" alt="Kỷ niệm Giáng Sinh đáng yêu" class="globe-photo"
+                      id="cardGlobePhoto">
+                    <div class="globe-vignette" aria-hidden="true"></div>
+                    <!-- Delicate animated snow & golden sparkles drifting inside the snow globe -->
+                    <svg class="globe-snow-overlay" viewBox="0 0 200 200" aria-hidden="true">
+                      <circle class="g-flake gf1" cx="38" cy="48" r="2.6" fill="#ffffff" />
+                      <circle class="g-flake gf2" cx="156" cy="44" r="2.2" fill="#fff8d6" />
+                      <circle class="g-flake gf3" cx="68" cy="30" r="2" fill="#ffffff" />
+                      <circle class="g-flake gf4" cx="164" cy="86" r="2.4" fill="#ffffff" />
+                      <circle class="g-flake gf5" cx="32" cy="96" r="2.1" fill="#fff8d6" />
+                      <circle class="g-flake gf6" cx="132" cy="36" r="2" fill="#ffffff" />
+                      <circle class="g-flake gf2" cx="102" cy="24" r="1.8" fill="#ffffff" />
+                      <circle class="g-flake gf4" cx="50" cy="116" r="2" fill="#ffffff" />
+                    </svg>
+                    <div class="globe-shine" aria-hidden="true"></div>
+                  </div>
+                  <div class="globe-base">
+                    <span>MERRY CHRISTMAS 2026</span>
+                  </div>
+                </div>
+
+                <p class="left-quote">“Chúc bé đêm Giáng Sinh rực rỡ ánh sao, ấm áp tình thân và ngập tràn những phép
+                  màu
+                  dịu kỳ.”</p>
+                <div class="left-ornament-line">✦ ❄️ ✦</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inside-Right Page (The Greeting Message) -->
+          <div class="card-leaf card-inside-right">
+            <div class="parchment-border">
+              <!-- Illustrated Holly & Pine Branch Header -->
+              <div class="holly-svg-header" aria-hidden="true">
+                <svg viewBox="0 0 180 38" width="150" height="32">
+                  <path d="M22,22 Q54,18 82,20" fill="none" stroke="#b88834" stroke-width="1.2" opacity="0.65" />
+                  <path d="M158,22 Q126,18 98,20" fill="none" stroke="#b88834" stroke-width="1.2" opacity="0.65" />
+                  <path d="M84,20 C72,8 60,12 58,21 C68,26 76,24 84,20 Z" fill="#1d6b45" />
+                  <path d="M96,20 C108,8 120,12 122,21 C112,26 104,24 96,20 Z" fill="#1d6b45" />
+                  <path d="M86,21 C76,28 70,32 62,31 C70,22 78,19 86,21 Z" fill="#145234" />
+                  <path d="M94,21 C104,28 110,32 118,31 C110,22 102,19 94,21 Z" fill="#145234" />
+                  <circle cx="90" cy="18" r="4.5" fill="#c81d2f" />
+                  <circle cx="84.5" cy="23" r="4.2" fill="#d92638" />
+                  <circle cx="95.5" cy="23" r="4.2" fill="#b31626" />
+                  <circle cx="88.8" cy="16.5" r="1.2" fill="#ffb8c0" />
+                  <circle cx="83.4" cy="21.6" r="1.1" fill="#ffb8c0" />
+                </svg>
+              </div>
+
+              <span class="card-date-tag">24 • 12 • 2026</span>
+              <h2 class="wish-heading">Giáng Sinh An Lành!</h2>
+              <p class="wish-recipient">Dear <strong id="displayRecipient">Bé Iuu của anh</strong>,</p>
+
+              <div class="wish-body" id="displayMessage">
+                Chúc bé Giáng sinh an lành nhá, văn 600 chữ thì anh chưa nghĩ ra rùiii. Nhưng mà từ tận tấm lòng của anh
+                thì
+                anh chúc bé năm giáng sinh đầu tiên tụi mình được cùng nhau sẽ mãi là kỉ niệm đẹp đẽ, đáng nhớ trong
+                lòng bé. Anh mong rằng sau này mỗi khi nhìn lại, bé sẽ luôn mỉm cười khi nhớ về khoảnh khắc này, và anh
+                mong rằng giáng sinh tụi mình cùng nhau không cụ thể bởi một con số nha bé. Cùng với món quà sớm anh
+                chuẩn bị cho bé, hy vọng nó sẽ mang đến cho bé niềm vui và hạnh phúc trong mùa giáng sinh này.
+                <br>Yêu bé nhiều!
+              </div>
+
+              <div class="wish-footer">
+                <div class="wish-signature">
+                  <span class="sig-label">Thân gửi bé iuuu nhó,</span>
+                  <span class="sig-name" id="displaySender">Ông Già Noel Phucsisme 🎅</span>
+                </div>
+                <div class="post-stamp" aria-hidden="true">
+                  <span>NORTH POLE</span>
+                  <strong>25 DEC</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Action Bar -->
+        <div class="card-actions">
+          <button type="button" class="card-action-btn" id="btnFoldToggle">
+            <span>📖</span> <span id="foldToggleText">Gấp thiệp</span>
+          </button>
+          <button type="button" class="card-action-btn primary" id="btnCustomize">
+            <span>✍️</span> <span>Viết lời chúc riêng</span>
+          </button>
+          <button type="button" class="card-action-btn" id="btnCardReplay">
+            <span>🛷</span> <span>Xem Ông Già Noel bay</span>
+          </button>
+          <button type="button" class="card-action-btn ghost" id="btnCloseCard"
+            title="Đóng thiệp để ngắm cảnh tuyết rơi">
+            <span>✕</span> <span>Ngắm cảnh</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMIZE GREETING MODAL -->
+    <div class="modal-overlay" id="customizeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+      aria-hidden="true">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h3 id="modalTitle">✍️ Tùy Chỉnh Thiệp Giáng Sinh</h3>
+          <button type="button" class="modal-close" id="btnCloseModal" aria-label="Đóng hộp thoại">✕</button>
+        </div>
+
+        <form id="customizeForm" class="customize-form">
+          <div class="form-group">
+            <label for="inputRecipient">Gửi đến (Tên người nhận)</label>
+            <input type="text" id="inputRecipient" maxlength="50" placeholder="Ví dụ: Gia đình yêu quý, Minh Anh...">
+          </div>
+
+          <div class="form-group">
+            <label>Chọn nhanh mẫu lời chúc</label>
+            <div class="preset-chips">
+              <button type="button" class="preset-chip" data-preset="warm">🎄 Ấm áp & An lành</button>
+              <button type="button" class="preset-chip" data-preset="love">❤️ Ngọt ngào</button>
+              <button type="button" class="preset-chip" data-preset="friends">✨ Bạn bè & Vui tươi</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="inputMessage">Lời chúc Giáng Sinh</label>
+            <textarea id="inputMessage" rows="4" maxlength="420"
+              placeholder="Nhập lời chúc Giáng Sinh của bạn..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="inputSender">Người gửi</label>
+            <input type="text" id="inputSender" maxlength="50" placeholder="Ví dụ: Người bạn nhỏ của bạn">
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="card-action-btn" id="btnCopyShareLink">🔗 Sao chép link gửi bạn bè</button>
+            <button type="submit" class="card-action-btn primary">✨ Lưu vào thiệp</button>
+          </div>
+          <p class="share-feedback" id="shareFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Subtle Studio Badge & Hint -->
+    <div class="scene-hint" id="sceneHint">
+      ✦ Kéo chuột xoay nhà 3D • Cuộn thu phóng • Nhấp bầu trời bắn pháo sao
+    </div>
+    <div class="signature-watermark" aria-label="Designed by Phucsisme">
+      Designed by Phucsisme
+    </div>
+  </main>
+
+  <!-- Hidden YouTube Background Music Player Mount -->
+  <div id="ytPlayerMount" class="yt-audio-mount" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+  <script>
+    if (typeof window.THREE === 'undefined') {
+      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.146.0/three.min.js"><\/script>');
+    }
+  </script>
+  <script src="scene3d.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+
+</html>
